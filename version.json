@@ -1,6 +1,6 @@
 {
   "versionCode": 3,
-  "versionName": "2.1.0",
+  "versionName": "3.1.0",
   "apkUrl": "https://github.com/0x-Restu/<NAMA_REPO>/releases/download/v2.1.0/<NAMA_FILE>.apk",
   "changelog": "Pembaruan v2.1.0: blokir layar eksternal/mirroring, Auto-DND saat ujian, peringatan baterai lemah, pemulihan jika HP mati, dan keamanan rilis R8.",
   "forceUpdate": true
