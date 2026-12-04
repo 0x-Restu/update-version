@@ -2,6 +2,6 @@
   "versionCode": 3,
   "versionName": "3.1.0",
   "apkUrl": "https://restuzawapp.infinityfreeapp.com",
-  "changelog": "Pembaruan v2.1.0: blokir layar eksternal/mirroring, Auto-DND saat ujian, peringatan baterai lemah, pemulihan jika HP mati, dan keamanan rilis R8.",
+  "changelog": "Pembaruan v3.1.0: blokir layar eksternal/mirroring, Auto-DND saat ujian, peringatan baterai lemah, pemulihan jika HP mati, dan keamanan rilis R8.",
   "forceUpdate": true
 }
